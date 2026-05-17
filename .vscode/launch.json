@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:KaapiPerks}",
+            "name": "Debug KaapiPerks",
+            "target": "KaapiPerks",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug KaapiPerks"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:KaapiPerks}",
+            "name": "Release KaapiPerks",
+            "target": "KaapiPerks",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release KaapiPerks"
+        }
+    ]
+}
